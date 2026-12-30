@@ -55,8 +55,6 @@ KNOWN ISSUES
   Mesen-S core of RetroArch.
 - Testing covered every game mode, with many scores forced to save time, but not every team, stadium, option and line of
   commentary.
-- The big screen subtitles for own goals, comebacks and hat tricks were checked by opening those screens directly, not
-  after a real play.
 - The subtitles come from an automatic transcription of the voices, so some lines may be wrong.
 Please report mistakes, with a screenshot, at https://github.com/IvanFerrel/fighting-eleven-english/issues
 

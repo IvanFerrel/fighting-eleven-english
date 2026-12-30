@@ -89,8 +89,6 @@ pressing Start. Enter a code again to turn it off.
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
 - The final build was tested by playing 41 routes in an emulator, with many scores forced to save time. That covers every
   game mode, but not every team, stadium, option and line of commentary.
-- The subtitles on the big screen for own goals, comebacks and hat tricks were checked by opening those screens directly,
-  not after a real play.
 - The subtitles come from an automatic transcription of the voices, so some lines may be wrong.
 
 If you find a mistake, please open an [issue](../../issues) with a screenshot.
